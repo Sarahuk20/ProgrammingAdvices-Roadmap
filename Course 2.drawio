@@ -1,6 +1,46 @@
-<mxfile host="app.diagrams.net" pages="3">
+<mxfile host="app.diagrams.net" pages="8">
+  <diagram id="QbkOX_PQ6VCer8rSnkRW" name="Problem 01">
+    <mxGraphModel dx="934" dy="517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="QsWuIaTs0QFTV17mS8JM" name="Problem 02">
+    <mxGraphModel dx="934" dy="517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Problem 03" id="du9Ej8Gfklxawp3lPiuC">
+    <mxGraphModel dx="934" dy="517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="4IJDigURiiqocaDuvw3O-0" />
+        <mxCell id="4IJDigURiiqocaDuvw3O-1" parent="4IJDigURiiqocaDuvw3O-0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Problem 04" id="jZ-B9MYe4oeK0kpD78Yq">
+    <mxGraphModel dx="934" dy="517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0Qz2uuzvKBuutsulxCP5-0" />
+        <mxCell id="0Qz2uuzvKBuutsulxCP5-1" parent="0Qz2uuzvKBuutsulxCP5-0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Problem 05" id="v4tt0CbHbME7TnjEXaER">
+    <mxGraphModel dx="934" dy="517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="tgi_KLj3tA3jx0OST7XG-0" />
+        <mxCell id="tgi_KLj3tA3jx0OST7XG-1" parent="tgi_KLj3tA3jx0OST7XG-0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
   <diagram name="Problem 46" id="UFjdJrGs3nwwawvtujz8">
-    <mxGraphModel dx="921" dy="478" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -72,8 +112,8 @@
         <mxCell id="vM335Ph87wjLjNoGXgUt-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Text" vertex="1">
           <mxGeometry height="30" width="60" x="440" y="180" as="geometry" />
         </mxCell>
-        <mxCell id="vM335Ph87wjLjNoGXgUt-23" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontSize=13;fontColor=#1B1F24;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Problem&amp;nbsp;&lt;/h1&gt;&lt;p&gt;Write a program to print all letters from A to Z.&amp;nbsp;&amp;nbsp;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="95" width="180" x="60" y="40" as="geometry" />
+        <mxCell id="vM335Ph87wjLjNoGXgUt-23" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontSize=13;labelBorderColor=light-dark(#121212,#FFFFFF);textShadow=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;font&gt;Problem&amp;nbsp;&lt;/font&gt;&lt;/h1&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot; style=&quot;font-size: 17px;&quot;&gt;Write a program to print all letters from A to Z.&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="110" width="250" y="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
